@@ -1,0 +1,51 @@
+label,text,category
+1,"SBI Alert: Your YONO account has been suspended due to incomplete KYC. Update PAN immediately at http://sbi-kyc-verify.xyz or account will be blocked in 2 hours.",fake_bank_notification
+1,"HDFC Bank Notice: Your debit card is deactivated today. Call customer support +91 9876543210 and share OTP to reactivate.",fake_bank_notification
+1,"ICICI Bank Security: Unauthorized login detected. Verify your netbanking PIN and CVV at https://icici-secure-login.top within 24 hours.",fake_bank_notification
+1,"Axis Bank Alert: Your account will be frozen tonight. Complete eKYC verification via http://axis-kyc.click immediately.",fake_bank_notification
+1,"RBI Warning: Your bank account is under legal notice. Contact officer at +91 9123456789 to avoid arrest warrant.",fake_bank_notification
+1,"Google Pay Cashback: You won Rs. 4,999 scratch card reward! Enter your UPI PIN to receive money into your bank account.",upi_payment_scam
+1,"PhonePe Refund: Rs. 2,500 refund pending. Scan QR code or approve collect request of Rs. 2,500 with your UPI PIN to claim.",upi_payment_scam
+1,"Paytm KYC Expired: Pay Rs. 10 verification fee via UPI handle verifypaytm@ybl or your wallet will be permanently blocked.",upi_payment_scam
+1,"BHIM UPI Reward: Claim Rs. 7,500 festival bonus now. Tap Approve and enter UPI PIN to receive funds instantly.",upi_payment_scam
+1,"OLX Buyer: I sent Rs. 15,000 via PhonePe QR code. Scan this QR and enter your UPI PIN to receive the payment.",upi_payment_scam
+1,"Urgent OTP Verification: Hi, I accidentally sent my bank OTP to your number. Please forward the 6-digit OTP immediately.",otp_pin_theft
+1,"WhatsApp Support: Your account will be banned in 1 hour. Send the 6-digit verification code sent to your phone to confirm ownership.",otp_pin_theft
+1,"Delivery Agent: Your Flipkart parcel cannot be delivered. Share the OTP received on SMS to reschedule or pay Rs. 49 fee.",otp_pin_theft
+1,"Dear Customer, your SIM card will be blocked today. Share your Aadhaar number and OTP on WhatsApp +91 9988776655.",otp_pin_theft
+1,"Amazon Lucky Draw: Congratulations! You won an iPhone 16 Pro Max in our anniversary contest. Pay Rs. 999 registration fee to claim.",fake_lottery
+1,"KBC Official Winner: Your WhatsApp number won Rs. 25,00,000 lottery prize! Contact Rana Pratap +91 9012345678 for processing fee.",fake_lottery
+1,"Flipkart Big Billion Winner: You are selected for a Rs. 50,000 cash prize. Claim at http://flipkart-reward.icu before midnight.",fake_lottery
+1,"Work From Home Job: Earn Rs. 3,000 to Rs. 8,000 daily by liking YouTube videos and rating hotels. Message HR on WhatsApp +91 9811223344.",fraudulent_job
+1,"Part-Time Data Entry Offer: No experience needed, earn Rs. 45,000/month. Pay Rs. 499 refundable registration fee to start today.",fraudulent_job
+1,"Amazon Hiring Remote Reviewers: Daily payout Rs. 5,000 via Telegram task group. Click https://t.me/amazon_task_pay_scam to join.",fraudulent_job
+1,"India Post: Your parcel is held at warehouse due to incomplete address. Pay Rs. 25 redelivery fee at http://indiapost-track.xyz.",fake_delivery
+1,"BlueDart Courier: Customs duty of Rs. 499 unpaid for your international package. Pay now at http://bluedart-customs.top or parcel returns.",fake_delivery
+1,"DTDC Express: Package detained by customs. Call +91 9765432109 and pay clearance charge immediately.",fake_delivery
+1,"Electricity Board Alert: Your power supply will be disconnected tonight at 9:30 PM because previous bill was not updated. Call +91 9822334455.",account_suspension
+1,"Netflix Billing Failed: Your membership is suspended. Update card number and CVV at http://netflix-billing-fix.buzz.",account_suspension
+1,"Income Tax Department: Your PAN card is flagged for penalty. Click http://itax-refund-verify.tk to avoid legal action.",account_suspension
+1,"SBI Customer Care Helpline: For failed UPI transaction refund, call our executive directly on +91 9845012345.",fake_customer_support
+1,"Airbnb Support Team: Your booking refund requires remote screen share via AnyDesk. Install app and share 9-digit code.",fake_customer_support
+0,"Your OTP for SBI netbanking login is 482910. Valid for 5 minutes. Do NOT share this OTP with anyone including bank staff.",genuine_otp_alert
+0,"HDFC Bank: 739104 is your One Time Password (OTP) for transaction of Rs. 1,250.00 at Amazon. Never share OTP with anyone.",genuine_otp_alert
+0,"ICICI Bank: 519204 is your OTP for card transaction of INR 890 at Zomato. Valid for 10 mins. Do not share OTP with anyone.",genuine_otp_alert
+0,"Axis Bank: Use OTP 640192 to complete your login. Never share your OTP or PIN with anyone.",genuine_otp_alert
+0,"Your Google verification code is 849201. Do not share this code with anyone.",genuine_otp_alert
+0,"IRCTC: 392014 is the OTP for your ticket booking. Valid for 10 minutes. Please do not share OTP.",genuine_otp_alert
+0,"Payment of Rs. 450.00 to Swiggy via Google Pay was successful. UPI Transaction ID: 412398765432. Debited from A/c XX4821.",genuine_payment_confirmation
+0,"PhonePe: Paid Rs. 1,200 to Apollo Pharmacy. UPI Ref No. 329874561209. Balance available: Rs. 18,450.25.",genuine_payment_confirmation
+0,"Paytm Receipt: Rs. 320.00 paid to Metro Rail Corp on 22 Dec 2026. Order ID: PTM982341. Thank you for using Paytm.",genuine_payment_confirmation
+0,"Google Pay: Paid Rs. 750.00 to BigBasket. UPI Ref: 509123847561. Payment successful.",genuine_payment_confirmation
+0,"Your electricity bill payment of Rs. 1,840 for Consumer No. 10293847 is received. Receipt #EB2026-8812.",genuine_payment_confirmation
+0,"ICICI Bank: Your account XX9012 is credited with Rs. 25,000.00 on 22-Dec-26 by NEFT salary transfer.",genuine_bank_notification
+0,"SBI YONO: Your monthly e-statement for November 2026 is ready. View it inside the official SBI YONO app.",genuine_bank_notification
+0,"College Notice: Semester 5 AI & Cybersecurity lab exam is scheduled for Friday 10:00 AM in Block B Room 204. Bring your student ID.",college_announcement
+0,"Department of CSE: Hackathon team registration closes tomorrow at 5:00 PM on the university portal. Contact faculty coordinator for queries.",college_announcement
+0,"Library Reminder: Please return borrowed reference books before 28 Dec to avoid late fee. Library timings: 8:30 AM to 7:00 PM.",college_announcement
+0,"Placement Cell Update: Infosys campus drive pre-placement talk is on Monday at 9:30 AM in the Main Auditorium.",college_announcement
+0,"Hey, are we still meeting at the library at 4 PM to review the project slides? Let me know once you reach campus.",normal_chat
+0,"Mom: Reached home safely. Dinner is ready, call me when you leave the office.",normal_chat
+0,"Team meeting moved to 3:30 PM today in Conference Room 2. Please bring the sprint demo notes.",normal_chat
+0,"Amazon.in: Your order #402-8819201 for Wireless Mouse has been delivered and handed directly to resident.",genuine_delivery
+0,"BlueDart: Your shipment AWB 7721904412 is out for delivery today. Track on bluedart.com.",genuine_delivery

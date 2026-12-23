@@ -1,0 +1,40 @@
+# Environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Dependencies & virtual environments
+node_modules/
+venv/
+.venv/
+env/
+ai-service/v/
+
+# Build & cache outputs
+dist/
+build/
+.vite/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs, temporary & OS files
+*.log
+logs/
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials & private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*serviceAccount*.json
